@@ -1494,7 +1494,7 @@ const RECIPES = [
         ]
       },
       {
-        "item": "Đường cát",
+        "item": "Dâu",
         "amount": "30 gram",
         "choices": [
           "30 gram",
@@ -1504,7 +1504,7 @@ const RECIPES = [
         ]
       },
       {
-        "item": "Dâu tây",
+        "item": "Nước cốt dâu",
         "amount": "20 gram",
         "choices": [
           "80 gram",
@@ -1515,12 +1515,12 @@ const RECIPES = [
       },
       {
         "item": "Trái tắc",
-        "amount": "15 gram",
+        "amount": "1 trái",
         "choices": [
-          "30 gram",
-          "15 gram",
-          "10 gram",
-          "20 gram"
+          "3 trái",
+          "1 trái",
+          "2 trái",
+          "4 trái"
         ]
       }
     ],
@@ -1562,17 +1562,17 @@ const RECIPES = [
         ]
       },
       {
-        "item": "Đường cát",
-        "amount": "45 gram",
+        "item": "Dâu",
+        "amount": "30 gram",
         "choices": [
-          "50 gram",
-          "60 gram",
+          "30 gram",
+          "20 gram",
           "45 gram",
-          "30 gram"
+          "60 gram"
         ]
       },
       {
-        "item": "Dâu tây",
+        "item": "Nước cốt dâu",
         "amount": "20 gram",
         "choices": [
           "80 gram",
@@ -1583,12 +1583,12 @@ const RECIPES = [
       },
       {
         "item": "Trái tắc",
-        "amount": "15 gram",
+        "amount": "1 trái",
         "choices": [
-          "30 gram",
-          "15 gram",
-          "10 gram",
-          "20 gram"
+          "3 trái",
+          "1 trái",
+          "2 trái",
+          "4 trái"
         ]
       }
     ],
